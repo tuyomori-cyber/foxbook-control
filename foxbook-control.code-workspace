@@ -41,6 +41,9 @@
 		},
 		{
 			"path": "../auto-shooter"
+		},
+		{
+			"path": "../foxbook-mirai-test"
 		}
 	]
 }

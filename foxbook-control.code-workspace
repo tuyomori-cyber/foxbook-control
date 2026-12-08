@@ -43,7 +43,7 @@
 			"path": "../auto-shooter"
 		},
 		{
-			"path": "../foxbook-mirai-test"
+			"path": "../foxbook-mirai-test/onnx-wakeword"
 		}
 	]
 }
